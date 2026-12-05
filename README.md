@@ -4,6 +4,8 @@ and never for a person who has trouble swallowing. Ask a clinician about tremor 
 
 # tremor-spoon-prototype-js
 
+[![ci](https://github.com/andrew-myers-collab/tremor-spoon-prototype-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/tremor-spoon-prototype-js/actions/workflows/ci.yml)
+
 JavaScript (Node 22) port of `tremor-spoon-prototype`. No npm dependency.
 
 ## Problem
