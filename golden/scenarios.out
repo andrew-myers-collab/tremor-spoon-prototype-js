@@ -1,0 +1,10 @@
+tremor_4hz      tremor=4 Hz, 5 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=cancel  limit: -6.0 dB, vol_err 1.0 deg
+tremor_6hz      tremor=6 Hz, 5 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=cancel  limit: -6.0 dB, vol_err 1.0 deg
+tremor_9hz      tremor=9 Hz, 3 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=cancel  limit: -6.0 dB
+tremor_12hz     tremor=12 Hz, 2 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=cancel  limit: -3.0 dB
+freq_drift      tremor=5 to 8 Hz, 4 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=cancel  limit: -4.0 dB
+amp_mod         tremor=6 Hz, 2 to 8 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=cancel  limit: -6.0 dB
+gyro_bias       tremor=6 Hz, 5 deg  voluntary=0.3 Hz 15 deg  bias=5 dps  mode=cancel  limit: -6.0 dB
+voluntary_only  tremor=none  voluntary=0.5 Hz 20 deg  bias=0.5 dps  mode=cancel  limit: vol_err 1.0 deg, servo RMS 1.0 deg
+large_tremor    tremor=6 Hz, 25 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=cancel  limit: 0.0 dB, sat > 0
+off_mode        tremor=6 Hz, 5 deg  voluntary=0.3 Hz 15 deg  bias=0.5 dps  mode=off  limit: |TR| <= 0.2 dB

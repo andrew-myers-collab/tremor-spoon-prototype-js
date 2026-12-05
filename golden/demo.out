@@ -1,0 +1,12 @@
+tremor_4hz  mode=cancel  TR=-21.5 dB  vol_err=0.04 deg  f_hat=4.00 Hz  sat=0  PASS (limit -6.0 dB, vol_err 1.0 deg)
+tremor_6hz  mode=cancel  TR=-18.9 dB  vol_err=0.05 deg  f_hat=6.00 Hz  sat=0  PASS (limit -6.0 dB, vol_err 1.0 deg)
+tremor_9hz  mode=cancel  TR=-15.2 dB  vol_err=0.04 deg  f_hat=9.00 Hz  sat=0  PASS (limit -6.0 dB)
+tremor_12hz  mode=cancel  TR=-4.1 dB  vol_err=0.04 deg  f_hat=12.00 Hz  sat=0  PASS (limit -3.0 dB)
+freq_drift  mode=cancel  TR=-21.3 dB  vol_err=0.05 deg  f_hat=7.98 Hz  sat=0  PASS (limit -4.0 dB)
+amp_mod  mode=cancel  TR=-11.6 dB  vol_err=0.04 deg  f_hat=5.99 Hz  sat=54  PASS (limit -6.0 dB)
+gyro_bias  mode=cancel  TR=-18.9 dB  vol_err=0.05 deg  f_hat=6.00 Hz  sat=0  PASS (limit -6.0 dB)
+voluntary_only  mode=cancel  TR=0.0 dB  vol_err=0.00 deg  f_hat=3.00 Hz  sat=0  PASS (limit vol_err 1.0 deg, servo RMS 1.0 deg)
+large_tremor  mode=cancel  TR=-5.2 dB  vol_err=0.26 deg  f_hat=6.00 Hz  sat=15441  PASS (limit 0.0 dB, sat > 0)
+off_mode  mode=off  TR=0.0 dB  vol_err=0.00 deg  f_hat=6.00 Hz  sat=0  PASS (limit |TR| <= 0.2 dB)
+10 scenario(s): 10 PASS, 0 FAIL
+Simulation only. A real spoon, servo, and hand will differ.

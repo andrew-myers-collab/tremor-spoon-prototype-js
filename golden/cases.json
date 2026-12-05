@@ -1,0 +1,132 @@
+[
+ {
+  "name": "demo",
+  "args": [
+   "demo"
+  ],
+  "exit": 0,
+  "stdout": "demo.out"
+ },
+ {
+  "name": "simulate_all_json",
+  "args": [
+   "simulate",
+   "--all",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "simulate_all_json.out"
+ },
+ {
+  "name": "simulate_all_text",
+  "args": [
+   "simulate",
+   "--all"
+  ],
+  "exit": 0,
+  "stdout": "simulate_all_text.out"
+ },
+ {
+  "name": "sweep_default",
+  "args": [
+   "sweep"
+  ],
+  "exit": 0,
+  "stdout": "sweep_default.out"
+ },
+ {
+  "name": "sweep_amp_2p5",
+  "args": [
+   "sweep",
+   "--amp",
+   "2.5"
+  ],
+  "exit": 0,
+  "stdout": "sweep_amp_2p5.out"
+ },
+ {
+  "name": "scenarios",
+  "args": [
+   "scenarios"
+  ],
+  "exit": 0,
+  "stdout": "scenarios.out"
+ },
+ {
+  "name": "off_mode_seed5_json",
+  "args": [
+   "simulate",
+   "tremor_6hz",
+   "--mode",
+   "off",
+   "--seed",
+   "5",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "off_mode_seed5_json.out"
+ },
+ {
+  "name": "voluntary_cancel_seed_neg",
+  "args": [
+   "simulate",
+   "voluntary_only",
+   "--seed",
+   "-3"
+  ],
+  "exit": 0,
+  "stdout": "voluntary_cancel_seed_neg.out"
+ },
+ {
+  "name": "csv_tremor_9hz",
+  "args": [
+   "simulate",
+   "tremor_9hz",
+   "--csv",
+   "@CSV@"
+  ],
+  "exit": 0,
+  "stdout": "tremor_9hz_csv.out",
+  "csv": "tremor_9hz.csv"
+ },
+ {
+  "name": "err_unknown",
+  "args": [
+   "simulate",
+   "nope"
+  ],
+  "exit": 2,
+  "stderr": "error: unknown scenario: nope (see 'scenarios')\n"
+ },
+ {
+  "name": "err_none",
+  "args": [
+   "simulate"
+  ],
+  "exit": 2,
+  "stderr": "error: give one scenario NAME or --all\n"
+ },
+ {
+  "name": "err_both",
+  "args": [
+   "simulate",
+   "tremor_6hz",
+   "--all"
+  ],
+  "exit": 2,
+  "stderr": "error: give one scenario NAME or --all\n"
+ },
+ {
+  "name": "err_csv_all",
+  "args": [
+   "simulate",
+   "--all",
+   "--csv",
+   "x.csv"
+  ],
+  "exit": 2,
+  "stderr": "error: --csv needs one scenario NAME\n"
+ }
+]

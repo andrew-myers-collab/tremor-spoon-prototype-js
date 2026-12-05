@@ -1,0 +1,6 @@
+node_modules/
+*.csv
+!golden/*.csv
+.vscode/
+.idea/
+*.log

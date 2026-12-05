@@ -1,0 +1,1 @@
+{"scenarios": [{"name": "tremor_6hz", "mode": "off", "tr_db": 0.0, "vol_err_deg": 0.0, "f_hat_hz": 6.0, "sat_count": 0, "limit": -6.0, "pass": null}]}
